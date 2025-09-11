@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aaron McIntyre</h1>
-<h3 align="center">A Software Engineer Student from Glasgow!</h3>
+<h3 align="center">A Student Software Engineer from Glasgow!</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aaron-mcintyre&label=Profile%20views&color=0e75b6&style=flat" alt="aaron-mcintyre" /> </p>
 
