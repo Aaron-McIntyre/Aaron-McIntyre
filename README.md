@@ -3,8 +3,8 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aaron-mcintyre&label=Profile%20views&color=0e75b6&style=flat" alt="aaron-mcintyre" /> </p>
 
-- 🔭 I’m currently working on **My Portfolio Website**
-
+- 🔭 I’m currently working on **A Portfolio Website**
+🔗 Check out my portfolio website: [aaronmcintyre.co.uk](https://aaronmcintyre.co.uk)
 - 🌱 I’m currently learning **NextJS and React!**
 
 <h3 align="left">Connect with me:</h3>
